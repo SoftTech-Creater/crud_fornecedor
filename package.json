@@ -1,0 +1,24 @@
+{
+  "name": "crud_fornecedor",
+  "version": "1.0.0",
+  "description": "CRUD Prova P2 Algoritmo II",
+  "homepage": "https://github.com/SoftTech-Creater/crud_fornecedor#readme",
+  "bugs": {
+    "url": "https://github.com/SoftTech-Creater/crud_fornecedor/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/SoftTech-Creater/crud_fornecedor.git"
+  },
+  "license": "ISC",
+  "author": "Euripedes",
+  "type": "module",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "dependencies": {
+    "express": "^5.2.1",
+    "sqlite3": "^6.0.1"
+  }
+}
